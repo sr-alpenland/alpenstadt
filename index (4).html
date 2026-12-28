@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Alpenstadt: 3D-Open-World-Spiel im Browser mit Schweizer Bergen, Bikepark und Miami.">
+<title>Alpenstadt: 3D-Bikespiel im Browser</title>
+<link rel="canonical" href="https://sr-alpenland.github.io/alpenstadt/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alpenstadt">
+<meta property="og:description" content="3D-Open-World-Spiel im Browser: Schweizer Berge, Bikepark und Miami. Gratis, ohne Installation.">
+<meta property="og:url" content="https://sr-alpenland.github.io/alpenstadt/">
+<style>
+html,body{height:100%;margin:0;background:#0b131c;color:#fff;font-family:system-ui,sans-serif}
+main{height:100%;display:grid;place-content:center;gap:14px;padding:0 24px;text-align:center}
+h1{margin:0;font-size:40px;letter-spacing:.02em}p{margin:0;color:#c6d2de}
+.i{max-width:46ch;margin:14px auto 0;font-size:14px;line-height:1.5;color:#93a4b5}
+#b{margin:auto;width:min(320px,80vw);height:10px;border-radius:5px;background:#22303e;overflow:hidden}#f{height:100%;width:0;background:#e8476b}
+</style>
+</head>
+<body>
+<main><h1>Alpenstadt</h1><div id="b"><div id="f"></div></div><p id="t">Spiel wird geladen …</p><p class="i">Gratis 3D-Open-World-Spiel im Browser: Fahre mit Mountainbike, Auto und Boot durch Schweizer Berge, einen Bikepark und Miami. Mit fünf Spielen, für PC, Handy und Controller.</p></main>
+<script>
+const U=[];
+/* Holt das gepackte Spiel, zeigt den Fortschritt und startet es */
+(async()=>{const t=document.getElementById('t'),f=document.getElementById('f'),N=23265803;
+ try{if(!window.DecompressionStream)throw Error('Dieser Browser ist zu alt. Bitte aktualisiere ihn.');
+  /* Beim ersten Mal laden und auf dem Gerät merken, danach startet es ohne Herunterladen */
+  const D='spiel.dat?v=23265803';let K=null,r=null;try{K=await caches.open('alpenstadt');r=await K.match(D)}catch(e){}
+  if(!r){r=await fetch(D);if(!r.ok)throw Error('Die Datei spiel.dat fehlt ('+r.status+').');if(K){const q=r.clone();K.put(D,q).then(async()=>{for(const k of await K.keys())if(!k.url.endsWith(D))K.delete(k)}).catch(()=>{})}}
+  let n=0;const z=r.body.pipeThrough(new TransformStream({transform(c,k){n+=c.byteLength;f.style.width=Math.min(100,n/N*100)+'%';t.textContent='Spiel wird geladen … '+Math.min(100,Math.round(n/N*100))+' %';k.enqueue(c)}}));
+  const h=await new Response(z.pipeThrough(new DecompressionStream('gzip'))).text();document.open();let p=0;for(const [a,l,x] of U){document.write(h.slice(p,a));document.write(x);p=a+l}document.write(h.slice(p));document.close()}
+ catch(e){t.textContent=(e&&e.message||'Laden hat nicht geklappt.')+' Lade die Seite neu.'}})();
+</script>
+</body>
+</html>
