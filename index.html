@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Alpenstadt: 3D-Open-World-Spiel im Browser mit Schweizer Bergen, Bikepark, Miami und Whistler.">
+<title>Alpenstadt</title>
+<style>
+html,body{height:100%;margin:0;background:#0b131c;color:#fff;font-family:system-ui,sans-serif}
+main{height:100%;display:grid;place-content:center;gap:14px;padding:0 24px;text-align:center}
+h1{margin:0;font-size:40px;letter-spacing:.02em}p{margin:0;color:#c6d2de}
+#b{width:min(320px,80vw);height:10px;border-radius:5px;background:#22303e;overflow:hidden}#f{height:100%;width:0;background:#e8476b}
+</style>
+</head>
+<body>
+<main><h1>Alpenstadt</h1><div id="b"><div id="f"></div></div><p id="t">Spiel wird geladen …</p></main>
+<script>
+/* Holt das gepackte Spiel, zeigt den Fortschritt und startet es */
+(async()=>{const t=document.getElementById('t'),f=document.getElementById('f'),N=20696475;
+ try{if(!window.DecompressionStream)throw Error('Dieser Browser ist zu alt. Bitte aktualisiere ihn.');
+  const r=await fetch('spiel.dat?v=20696475');if(!r.ok)throw Error('Die Datei spiel.dat fehlt ('+r.status+').');
+  let n=0;const z=r.body.pipeThrough(new TransformStream({transform(c,k){n+=c.byteLength;f.style.width=Math.min(100,n/N*100)+'%';t.textContent='Spiel wird geladen … '+Math.min(100,Math.round(n/N*100))+' %';k.enqueue(c)}}));
+  const h=await new Response(z.pipeThrough(new DecompressionStream('gzip'))).text();document.open();document.write(h);document.close()}
+ catch(e){t.textContent=(e&&e.message||'Laden hat nicht geklappt.')+' Lade die Seite neu.'}})();
+</script>
+</body>
+</html>
