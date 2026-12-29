@@ -97,3 +97,7 @@ Diese Inhalte sind nur als Teil des fertigen Spiels enthalten. Sie dürfen nicht
 - [Wooden Crate (Quixel Megascans)](https://www.fab.com/listings/11ea03f3-6735-469a-9065-baf831b4c036)
 - [Wooden Floor (Quixel Megascans)](https://www.fab.com/listings/0ed8f5fe-91c2-48e8-b68d-d400b9557867)
 - [Wooden Planks (Quixel Megascans)](https://www.fab.com/listings/bfb804ec-90db-4cee-90fb-c4d9f05e82ae)
+
+## Schrift
+
+- Barlow Condensed von The Barlow Project Authors, [SIL Open Font License 1.1](https://github.com/jpt/barlow)
