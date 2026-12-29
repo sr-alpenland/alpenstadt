@@ -101,3 +101,11 @@ Diese Inhalte sind nur als Teil des fertigen Spiels enthalten. Sie dürfen nicht
 ## Schrift
 
 - Barlow Condensed von The Barlow Project Authors, [SIL Open Font License 1.1](https://github.com/jpt/barlow)
+
+## Vom Spieler beigesteuert (Update 61)
+
+Diese Modelle hat der Spieler zum Einbauen hochgeladen. Urheber und Links werden noch ergänzt:
+Gewehr «FPS Guns 4K Rifle 1», «SWAT Operator», «Old Tram», «Generic Sport Coupe», «ZX10R 2007», «Cantilever House», «Slides with a springboard», Helm, «Door Pack», «Low Poly Wolf», Strecke (3D-Scan).
+
+- «modern house»: qurbanova.irade, https://sketchfab.com/3d-models/modern-house-5dd761507e3548b19f186207cde65fbb, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), verkleinert und geändert
+- «Lumen City Sampler» (RFKits), «Forest Terrain» und «Nordic Forest Rock» (Quixel Megascans): Fab Standard License
