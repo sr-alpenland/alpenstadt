@@ -46,7 +46,8 @@ h1{margin:0;font-size:clamp(38px,9vw,64px);font-weight:900;font-style:italic;let
   const hol=async d=>{let r=K&&await K.match(d.k);if(!r){r=await fetch(d.k);if(!r.ok)throw Error('Das Spiel konnte nicht geladen werden ('+r.status+').');if(K)K.put(d.k,r.clone()).catch(()=>{})}
    const b=new Uint8Array(d.bytes),g=r.body.getReader();for(;;){const {done,value}=await g.read();if(done)break;if(d.n+value.length>d.bytes)throw Error('Die Datei wird gerade erneuert.');b.set(value,d.n);d.n+=value.length;zeig()}if(d.n!==d.bytes){if(K)await K.delete(d.k);throw Error('Das Laden wurde unterbrochen.')}return b};
   const [c,p]=await Promise.all(L.map(hol));if(K)for(const a of await K.keys())if(!a.url.endsWith('/version')&&!L.some(d=>a.url.endsWith(d.k)))K.delete(a);
-  const h=await new Response(new Blob([c]).stream().pipeThrough(new DecompressionStream('gzip'))).text();document.open();(document.defaultView||window).__PK=p;document.write(h);document.close()}
+  const pc={};/* Modelle vorab vom Browser entpacken lassen, das geht viel schneller */const aus=async()=>{try{const l=new DataView(p.buffer).getUint32(0,true),H=JSON.parse(new TextDecoder().decode(p.subarray(4,4+l)));await Promise.all(Object.keys(H).filter(n=>H[n][2]).map(async n=>{const e=H[n],u=new Uint8Array(await new Response(new Blob([p.subarray(4+l+e[0],4+l+e[0]+e[1])]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());if(u.length===e[2])pc[n]=u}))}catch(e){}};
+  const [h]=await Promise.all([new Response(new Blob([c]).stream().pipeThrough(new DecompressionStream('gzip'))).text(),aus()]);document.open();{const w=document.defaultView||window;w.__PK=p;w.__PC=pc}document.write(h);document.close()}
  catch(e){t.textContent=(e&&e.message||'Laden hat nicht geklappt.')+' Lade die Seite neu.'}})();
 </script>
 </body>
