@@ -33,7 +33,7 @@ h1{margin:0;font-size:clamp(38px,9vw,64px);font-weight:900;font-style:italic;let
 </style>
 </head>
 <body>
-<main><h1>Alpen<span>stadt</span></h1><div id="b"><div id="f"></div></div><p id="t" role="status">Spiel wird geladen …</p><p class="i">Gratis 3D-Spiel im Browser: Fahre mit Mountainbike, Auto und Boot durch Schweizer Berge, einen Bikepark und Miami. Mit fünf Spielen, für PC, Handy und Controller. Beim ersten Mal werden 23 MB geladen, danach startet es schneller.</p></main>
+<main><h1>Alpen<span>stadt</span></h1><div id="b"><div id="f"></div></div><p id="t" role="status">Spiel wird geladen …</p><p class="i">Gratis 3D-Spiel im Browser: Fahre mit Mountainbike, Auto und Boot durch Schweizer Berge, einen Bikepark und Miami. Mit fünf Spielen, für PC, Handy und Controller. Beim ersten Mal werden 20 MB geladen, danach startet es schneller.</p></main>
 <script>
 /* Laedt den Code (spiel.dat) und die Modelle (pack.dat), merkt sich beides auf dem Geraet. Bei Updates wird nur geladen, was neu ist. Ohne Internet startet die gemerkte Fassung. */
 (async()=>{const t=document.getElementById('t'),f=document.getElementById('f');if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
@@ -43,11 +43,11 @@ h1{margin:0;font-size:clamp(38px,9vw,64px);font-weight:900;font-style:italic;let
   if(V){if(K)K.put('version',new Response(JSON.stringify(V))).catch(()=>{})}else if(K){const a=await K.match('version');if(a)V=await a.json()}
   if(!V)throw Error('Keine Verbindung zum Internet.');
   const L=[V.code,V.pack].map(d=>({...d,k:d.datei+'?h='+d.h,n:0})),G=L[0].bytes+L[1].bytes,zeig=()=>{const p=Math.min(100,Math.round((L[0].n+L[1].n)/G*100));f.style.width=p+'%';t.textContent=p<100?'Spiel wird geladen … '+p+' %':'Gleich geht es los …'};
-  const hol=async d=>{let r=K&&await K.match(d.k);if(!r){r=await fetch(d.k);if(!r.ok)throw Error('Das Spiel konnte nicht geladen werden ('+r.status+').');if(K)K.put(d.k,r.clone()).catch(()=>{})}
+  const merk=[];const hol=async d=>{let r=K&&await K.match(d.k);if(!r){r=await fetch(d.k);if(!r.ok)throw Error('Das Spiel konnte nicht geladen werden ('+r.status+').');if(K)merk.push(K.put(d.k,r.clone()).catch(()=>{}))}
    const b=new Uint8Array(d.bytes),g=r.body.getReader();for(;;){const {done,value}=await g.read();if(done)break;if(d.n+value.length>d.bytes)throw Error('Die Datei wird gerade erneuert.');b.set(value,d.n);d.n+=value.length;zeig()}if(d.n!==d.bytes){if(K)await K.delete(d.k);throw Error('Das Laden wurde unterbrochen.')}return b};
-  const [c,p]=await Promise.all(L.map(hol));if(K)for(const a of await K.keys())if(!a.url.endsWith('/version')&&!L.some(d=>a.url.endsWith(d.k)))K.delete(a);
+  const [c,p]=await Promise.all(L.map(hol));if(K)for(const a of await K.keys())if(!a.url.endsWith('/version')&&!L.some(d=>a.url.endsWith(d.k))&&!(V.mehr&&a.url.endsWith(V.mehr.datei+'?h='+V.mehr.h)))K.delete(a);
   const pc={};/* Modelle vorab vom Browser entpacken lassen, das geht viel schneller */const aus=async()=>{try{const l=new DataView(p.buffer).getUint32(0,true),H=JSON.parse(new TextDecoder().decode(p.subarray(4,4+l)));await Promise.all(Object.keys(H).filter(n=>H[n][2]).map(async n=>{const e=H[n],u=new Uint8Array(await new Response(new Blob([p.subarray(4+l+e[0],4+l+e[0]+e[1])]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer());if(u.length===e[2])pc[n]=u}))}catch(e){}};
-  const [h]=await Promise.all([new Response(new Blob([c]).stream().pipeThrough(new DecompressionStream('gzip'))).text(),aus()]);document.open();{const w=document.defaultView||window;w.__PK=p;w.__PC=pc}document.write(h);document.close()}
+  const [h]=await Promise.all([new Response(new Blob([c]).stream().pipeThrough(new DecompressionStream('gzip'))).text(),aus(),Promise.race([Promise.all(merk),new Promise(q=>setTimeout(q,2500))])]);document.open();{const w=document.defaultView||window;w.__PK=p;w.__PC=pc;w.__PS=V.mehr}document.write(h);document.close()}
  catch(e){t.textContent=(e&&e.message||'Laden hat nicht geklappt.')+' Lade die Seite neu.'}})();
 </script>
 </body>
