@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"Alpenstadt","alternateName":["Alpenstadt SHLDN","SHLDN Alpenstadt"],"url":"https://sr-alpenland.github.io/alpenstadt/","image":"https://sr-alpenland.github.io/alpenstadt/vorschau.jpg","description":"Gratis 3D-Spiel im Browser: Schweizer Berge, Bikepark, Miami, Autos und Battle-Modus. Für Handy und PC, ohne Anmeldung.","inLanguage":"de","genre":["Open World","Mountainbike","Rennspiel"],"gamePlatform":["Browser","Android","PC"],"operatingSystem":"Alle","applicationCategory":"GameApplication","isAccessibleForFree":true,"dateModified":"2026-12-31","offers":{"@type":"Offer","price":"0","priceCurrency":"CHF"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["VideoGame","WebApplication"],"name":"Alpenstadt","alternateName":["Alpenstadt SHLDN","SHLDN Alpenstadt"],"url":"https://sr-alpenland.github.io/alpenstadt/","image":["https://sr-alpenland.github.io/alpenstadt/alpenstadt-titel.jpg","https://sr-alpenland.github.io/alpenstadt/alpenstadt-bike.jpg"],"description":"Gratis 3D-Spiel im Browser: Schweizer Berge, Bikepark, Miami, Autos und Battle-Modus. Für Handy und PC, ohne Anmeldung.","inLanguage":"de","genre":["Open World","Mountainbike","Rennspiel"],"gamePlatform":["Browser","Android","PC"],"operatingSystem":"Alle","applicationCategory":"GameApplication","isAccessibleForFree":true,"dateModified":"2026-12-31","offers":{"@type":"Offer","price":"0","priceCurrency":"CHF"}}</script>
 <meta name="theme-color" content="#0b131c">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -20,13 +20,21 @@
 <meta property="og:title" content="Alpenstadt: gratis 3D-Spiel">
 <meta property="og:description" content="Bikes, Autos, Schweizer Berge, Miami und Battle-Modus. Direkt im Browser, ohne Anmeldung.">
 <meta property="og:url" content="https://sr-alpenland.github.io/alpenstadt/">
-<meta property="og:image" content="https://sr-alpenland.github.io/alpenstadt/vorschau.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="Alpenstadt">
+<meta property="og:image" content="https://sr-alpenland.github.io/alpenstadt/alpenstadt-titel.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1008">
+<meta property="og:image" content="https://sr-alpenland.github.io/alpenstadt/alpenstadt-bike.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1600">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 html,body{height:100%;margin:0;background:#0b131c;color:#fff;font-family:system-ui,sans-serif}
-body{background:linear-gradient(#0b131c88,#0b131c 82%),url(vorschau.jpg) center/cover no-repeat fixed #0b131c}
+.g{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 0}
+main{position:relative;background:linear-gradient(transparent 30%,#0b131cb0 60%,#0b131c 74%)}
+.k{position:fixed;top:max(18px,env(safe-area-inset-top));right:max(18px,env(safe-area-inset-right));width:min(30vw,46vh);height:auto;border-radius:18px;border:3px solid #fff;box-sizing:border-box;box-shadow:0 10px 34px #000a}
+@media(orientation:portrait){.g{height:58%}main{background:linear-gradient(transparent 18%,#0b131cb0 35%,#0b131c 43%)}.k{position:static;width:min(52vw,28vh)}}
 main{min-height:100%;box-sizing:border-box;display:grid;align-content:end;justify-items:center;gap:12px;padding:24px 24px max(48px,env(safe-area-inset-bottom));text-align:center}
 h1{margin:0;font-size:clamp(38px,9vw,64px);font-weight:900;font-style:italic;letter-spacing:-.02em;text-transform:uppercase;text-shadow:0 3px 14px #000a}h1 span{color:#ff4f7a}p{margin:0;color:#dfe8f2;text-shadow:0 1px 6px #000}
 .i{max-width:52ch;font-size:14px;line-height:1.5;color:#b9c7d5}
@@ -34,7 +42,8 @@ h1{margin:0;font-size:clamp(38px,9vw,64px);font-weight:900;font-style:italic;let
 </style>
 </head>
 <body>
-<main><h1>Alpen<span>stadt</span></h1><div id="b"><div id="f"></div></div><p id="t" role="status">Spiel wird geladen …</p><p class="i">Gratis 3D-Spiel im Browser: Fahre mit Mountainbike, Auto und Boot durch Schweizer Berge, einen Bikepark und Miami. Mit fünf Spielen, für PC, Handy und Controller. Beim ersten Mal werden 20 MB geladen, danach startet es schneller.</p></main>
+<img class="g" src="alpenstadt-titel.jpg" width="1920" height="1008" alt="Alpenstadt: Sprung mit dem Mountainbike im 3D-Bikespiel" fetchpriority="high">
+<main><img class="k" src="alpenstadt-bike.jpg" width="1600" height="1600" alt="Alpenstadt SHLDN: Biker mit weissem Helm und Mountainbike"><h1>Alpen<span>stadt</span></h1><div id="b"><div id="f"></div></div><p id="t" role="status">Spiel wird geladen …</p><p class="i">Gratis 3D-Spiel im Browser: Fahre mit Mountainbike, Auto und Boot durch Schweizer Berge, einen Bikepark und Miami. Mit fünf Spielen, für PC, Handy und Controller. Beim ersten Mal werden 20 MB geladen, danach startet es schneller.</p></main>
 <script>
 /* Laedt den Code (spiel.dat) und die Modelle (pack.dat), merkt sich beides auf dem Geraet. Bei Updates wird nur geladen, was neu ist. Ohne Internet startet die gemerkte Fassung. */
 (async()=>{const t=document.getElementById('t'),f=document.getElementById('f');if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
