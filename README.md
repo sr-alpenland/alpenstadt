@@ -1,6 +1,6 @@
 # Alpenstadt
 
-3D-Open-World-Spiel, das direkt im Browser läuft: Schweizer Berge, Bikeparks, Miami, Whistler und 22 Inseln rundherum, mit Bikes, Autos, Jet, Booten und sieben Spielen in einer Lobby.
+3D-Open-World-Spiel, das direkt im Browser läuft: Schweizer Berge, Bikeparks, Miami, Whistler und 22 Inseln rundherum, mit Bikes, Autos, Jet, Booten und acht Spielen in einer Lobby.
 
 ## Spielen
 
@@ -17,6 +17,11 @@ Am Handy: andere Tabs schliessen und beim Start «Handy» wählen.
 - Verrückte Häuser und grosse Skulpturen in acht Grossstädten
 - Tulpen-Insel, Winterinsel und Pirateninsel neu gestaltet
 - Alle Bikepark-Lifte fahren mit dem Velo nach oben
+
+## Neu in Update 92
+
+- Bau Royale: neues Spiel mit Kamera hinter der Figur, Bauen und Bearbeiten, eigener Map und eigenen Tasten
+- Aus dem Flugzeug sieht man bis etwa 2000 m Höhe viel mehr
 
 ## Neu in Update 91
 
