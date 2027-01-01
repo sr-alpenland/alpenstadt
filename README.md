@@ -18,6 +18,13 @@ Am Handy: andere Tabs schliessen und beim Start «Handy» wählen.
 - Tulpen-Insel, Winterinsel und Pirateninsel neu gestaltet
 - Alle Bikepark-Lifte fahren mit dem Velo nach oben
 
+## Neu in Update 94
+
+- Bau Royale am PC: grosses Einstellungs-Menü mit über 100 Einstellungen (Empfindlichkeit für Maus und Controller, Totzonen, Bauen, Bearbeiten, Grafik, Ton, Tasten und Knöpfe)
+- Bearbeiten nur mit erlaubten Formen, verbotene werden rot angezeigt
+- Eigenes Fadenkreuz für jede Waffe, Nahvisier und Zielfernrohr in der Ich-Ansicht, Enterhaken, Mini-Schild und Schildtrank
+- Sprinten mit Energie, Holz, Stein und Metall, schärferes Bild und ein Übungsplatz ohne Gegner
+
 ## Neu in Update 93
 
 - Bau Royale am PC: Start im Luftschiff, Sturzflug mit Leuchtspuren, Kompass, neue Anzeigen, durchsichtige Bauteile, Sprungmatten und eine buntere Insel
