@@ -1,6 +1,6 @@
 # Alpenstadt
 
-3D-Open-World-Spiel, das direkt im Browser läuft: Schweizer Berge, Bikepark, Miami und Whistler, mit Bikes, Autos, Jet, Booten und sieben Spielen in einer Lobby.
+3D-Open-World-Spiel, das direkt im Browser läuft: Schweizer Berge, Bikeparks, Miami, Whistler und 22 Inseln rundherum, mit Bikes, Autos, Jet, Booten und sieben Spielen in einer Lobby.
 
 ## Spielen
 
