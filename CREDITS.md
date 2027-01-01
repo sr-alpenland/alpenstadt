@@ -109,3 +109,5 @@ Gewehr «FPS Guns 4K Rifle 1», «SWAT Operator», «Old Tram», «Generic Sport
 
 - «modern house»: qurbanova.irade, https://sketchfab.com/3d-models/modern-house-5dd761507e3548b19f186207cde65fbb, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), verkleinert und geändert
 - «Lumen City Sampler» (RFKits), «Forest Terrain» und «Nordic Forest Rock» (Quixel Megascans): Fab Standard License
+
+- Dinosaurier: «Dinosaur Animated Pack» von Quaternius (quaternius.com), CC0 1.0. Haut, Rundung und Bewegung für Alpenstadt angepasst.
