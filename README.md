@@ -4,9 +4,19 @@
 
 ## Spielen
 
+Direkt hier: **https://sr-alpenland.github.io/alpenstadt/**
+
 `index.html` startet das Spiel, `spiel.dat` enthält es gepackt. Beim ersten Start werden etwa 21 MB geladen. Läuft auf PC, Handy und mit Controller in Browsern mit WebGL 2.
 
 Am Handy: andere Tabs schliessen und beim Start «Handy» wählen.
+
+## Neu in Update 90 (1. Januar 2027)
+
+- Neue Dinos, die auf ihrer Insel herumlaufen
+- Autos im Verkehr klauen, mit Verfolgung durch die Polizei
+- Verrückte Häuser und grosse Skulpturen in acht Grossstädten
+- Tulpen-Insel, Winterinsel und Pirateninsel neu gestaltet
+- Alle Bikepark-Lifte fahren mit dem Velo nach oben
 
 ## Mitspielen
 
