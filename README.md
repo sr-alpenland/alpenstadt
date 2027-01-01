@@ -18,6 +18,12 @@ Am Handy: andere Tabs schliessen und beim Start «Handy» wählen.
 - Tulpen-Insel, Winterinsel und Pirateninsel neu gestaltet
 - Alle Bikepark-Lifte fahren mit dem Velo nach oben
 
+## Neu in Update 91
+
+- Freunde stehen jetzt auch auf den neuen Inseln am richtigen Ort
+- Zusammen in einem Auto, Jet oder Boot fahren
+- Freunde als grüner Punkt auf der Karte
+
 ## Mitspielen
 
 Für Freundesrunden verbindet sich das Spiel über den öffentlichen Vermittlungsdienst von [PeerJS](https://peerjs.com).
