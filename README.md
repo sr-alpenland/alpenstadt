@@ -18,6 +18,10 @@ Am Handy: andere Tabs schliessen und beim Start «Handy» wählen.
 - Tulpen-Insel, Winterinsel und Pirateninsel neu gestaltet
 - Alle Bikepark-Lifte fahren mit dem Velo nach oben
 
+## Neu in Update 93
+
+- Bau Royale am PC: Start im Luftschiff, Sturzflug mit Leuchtspuren, Kompass, neue Anzeigen, durchsichtige Bauteile, Sprungmatten und eine buntere Insel
+
 ## Neu in Update 92
 
 - Bau Royale: neues Spiel mit Kamera hinter der Figur, Bauen und Bearbeiten, eigener Map und eigenen Tasten
