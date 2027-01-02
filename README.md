@@ -18,6 +18,11 @@ Am Handy: andere Tabs schliessen und beim Start «Handy» wählen.
 - Tulpen-Insel, Winterinsel und Pirateninsel neu gestaltet
 - Alle Bikepark-Lifte fahren mit dem Velo nach oben
 
+## Neu in Update 95
+
+- Kaiserhorn, der grösste Berg, ist jetzt 1600 Meter hoch, mit einer Riesenrampe für über 20 Sekunden Airtime
+- Grafikstufe «Flüssig» zielt auf 120 Bilder pro Sekunde, auch auf dem Handy
+
 ## Neu in Update 94
 
 - Bau Royale am PC: grosses Einstellungs-Menü mit über 100 Einstellungen (Empfindlichkeit für Maus und Controller, Totzonen, Bauen, Bearbeiten, Grafik, Ton, Tasten und Knöpfe)
